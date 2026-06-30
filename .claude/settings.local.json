@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Program Files/Eclipse Adoptium/jdk-17.0.16.8-hotspot/bin/**)",
+      "Read(//c/Users/61432/AppData/Roaming/.minecraft/**)",
+      "Bash(where gradle *)",
+      "Read(//c/Program Files/Eclipse Adoptium/**)",
+      "Read(//c/Users/61432/AppData/Local/Programs/**)",
+      "Read(//c/Users/61432/AppData/Roaming/**)",
+      "Bash(curl -fL -A \"Mozilla/5.0\" -o forge-mdk.zip \"https://maven.minecraftforge.net/net/minecraftforge/forge/1.19.2-43.3.2/forge-1.19.2-43.3.2-mdk.zip\")",
+      "Bash(unzip -o forge-mdk.zip -d _mdk_tmp)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.name=tmp -c user.email=t@t status --short)",
+      "Bash(\"/c/Program Files/Eclipse Adoptium/jdk-17.0.19.10-hotspot/bin/java.exe\" -version)",
+      "Bash(powershell.exe -NoProfile -Command \"[Environment]::GetEnvironmentVariable\\('JAVA_HOME','Machine'\\)\")",
+      "Bash(export JAVA_HOME=\"/c/Program Files/Eclipse Adoptium/jdk-17.0.19.10-hotspot\")",
+      "Bash(echo 'JAVA_HOME=/c/Program Files/Eclipse Adoptium/jdk-17.0.19.10-hotspot')",
+      "Bash(./gradlew build *)",
+      "Bash(tee /c/Users/61432/AppData/Local/Temp/claude/D--Codes-MCmode/e4830670-d4b4-4569-b680-11e0bb4c66f9/scratchpad/build.log)",
+      "Bash(tail -30 /c/Users/61432/AppData/Local/Temp/claude/D--Codes-MCmode/e4830670-d4b4-4569-b680-11e0bb4c66f9/tasks/bkjcjh9qa.output | grep -iE \"BUILD|error|FAIL|decompile|recompile|task\" | head -20; echo \"=== quick grep success ===\"; grep -c \"BUILD SUCCESSFUL\" /c/Users/61432/AppData/Local/Temp/claude/D--Codes-MCmode/e4830670-d4b4-4569-b680-11e0bb4c66f9/tasks/bkjcjh9qa.output)",
+      "Bash(echo \"=== locate decompiled MC sources \\(Player.java etc.\\) ===\"; find ~/.gradle/caches/forge_gradle -name \"*.jar\" 2>/dev/null | grep -iE \"sources|src\" | head; echo \"--- search dirs with net/minecraft sources ---\"; find ~/.gradle/caches/forge_gradle -type d -name \"minecraft\" 2>/dev/null | head; echo \"--- any extracted Player.java? ---\"; find ~/.gradle/caches -path \"*net/minecraft*Player.java\" 2>/dev/null | head -3)",
+      "Bash(./gradlew runClient --console=plain)",
+      "Bash(tee /c/Users/61432/AppData/Local/Temp/claude/D--Codes-MCmode/e4830670-d4b4-4569-b680-11e0bb4c66f9/scratchpad/runclient.log)",
+      "Bash(grep -vE \"^\\\\s*$\")",
+      "Bash(./gradlew tasks *)",
+      "Bash(./gradlew genVSCodeRuns --console=plain)"
+    ]
+  }
+}
